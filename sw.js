@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_PREFIX = "justyna3-testy-z-ustaw-";
-const CACHE_NAME = `${CACHE_PREFIX}v4`;
+const CACHE_NAME = `${CACHE_PREFIX}v5`;
 const APP_FILES = [
   "./",
   "./index.html",
@@ -36,6 +36,10 @@ const APP_FILES = [
   "./materialy-do-nauki/miniatury/uslugi-hotelarskie-streszczenie.png",
   "./materialy-do-nauki/miniatury/uslugi-hotelarskie.png",
   "./materialy-do-nauki/ustawa_streszczenie.pdf",
+  "./materialy-do-nauki/Rozporzadzenie_UE_2024_1028_streszczenie_do_testu_i_rozmowy-1.pdf",
+  "./materialy-do-nauki/miniatury/najem-krotkoterminowy-streszczenie.png",
+  "./materialy-do-nauki/Bialystok_turystyka_lokalne_uwarunkowania_nabor_43_26.pdf",
+  "./materialy-do-nauki/miniatury/bialystok-turystyka.png",
   "./data/pytania_uslugi_hotelarskie.csv",
   "./data/pytania_najem_krotkoterminowy.csv",
   "./data/pytania_samorzad_gminny.csv",
