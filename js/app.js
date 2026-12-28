@@ -35,6 +35,7 @@
   });
 
   const STUDY_MATERIALS = Object.freeze([
+    { id: "bialystok-sciaga", title: "Białystok – ściąga", file: "materialy-do-nauki/Sciaga-Bialystok.png" },
     { id: "uslugi-hotelarskie-pdf", title: "Ustawa o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych", type: "pdf", preview: "materialy-do-nauki/miniatury/uslugi-hotelarskie.png", file: "materialy-do-nauki/01_Ustawa_uslugi_hotelarskie.pdf" },
     { id: "najem-krotkoterminowy-pdf", title: "Rozporządzenie (UE) 2024/1028 w sprawie danych dotyczących najmu krótkoterminowego", type: "pdf", preview: "materialy-do-nauki/miniatury/najem-krotkoterminowy.png", file: "materialy-do-nauki/02_OJ_L_202401028_PL_TXT.pdf" },
     { id: "samorzad-gminny-pdf", title: "Ustawa o samorządzie gminnym", type: "pdf", preview: "materialy-do-nauki/miniatury/samorzad-gminny.png", file: "materialy-do-nauki/03_Ustawa_samorzad_gminny.pdf" },
@@ -49,7 +50,6 @@
     { id: "najem-krotkoterminowy-plansza", title: "Najem krótkoterminowy w UE", file: "materialy-do-nauki/Najem_krótkoterminowy_w_UE.png" },
     { id: "najem-krotkoterminowy-streszczenie", title: "Najem krótkoterminowy w UE – streszczenie rozporządzenia", type: "pdf", preview: "materialy-do-nauki/miniatury/najem-krotkoterminowy-streszczenie.png", file: "materialy-do-nauki/Rozporzadzenie_UE_2024_1028_streszczenie_do_testu_i_rozmowy-1.pdf" },
     { id: "bialystok-turystyka", title: "Białystok – turystyka i lokalne uwarunkowania", type: "pdf", preview: "materialy-do-nauki/miniatury/bialystok-turystyka.png", file: "materialy-do-nauki/Bialystok_turystyka_lokalne_uwarunkowania_nabor_43_26.pdf" },
-    { id: "bialystok-sciaga", title: "Białystok – ściąga", file: "materialy-do-nauki/Sciaga-Bialystok.png" },
     { id: "samorzad-gminny-plansza", title: "Samorząd gminny", file: "materialy-do-nauki/Samorząd_Gminny.png" },
     { id: "pracownicy-samorzadowi-plansza", title: "Pracownicy samorządowi", file: "materialy-do-nauki/Ustawa_o_pracownikach_samorządowych.png" },
     { id: "kodeks-postepowania", title: "Kodeks postępowania administracyjnego", file: "materialy-do-nauki/Kodeks postępowania.png" },
