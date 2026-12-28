@@ -49,6 +49,7 @@
     { id: "najem-krotkoterminowy-plansza", title: "Najem krótkoterminowy w UE", file: "materialy-do-nauki/Najem_krótkoterminowy_w_UE.png" },
     { id: "najem-krotkoterminowy-streszczenie", title: "Najem krótkoterminowy w UE – streszczenie rozporządzenia", type: "pdf", preview: "materialy-do-nauki/miniatury/najem-krotkoterminowy-streszczenie.png", file: "materialy-do-nauki/Rozporzadzenie_UE_2024_1028_streszczenie_do_testu_i_rozmowy-1.pdf" },
     { id: "bialystok-turystyka", title: "Białystok – turystyka i lokalne uwarunkowania", type: "pdf", preview: "materialy-do-nauki/miniatury/bialystok-turystyka.png", file: "materialy-do-nauki/Bialystok_turystyka_lokalne_uwarunkowania_nabor_43_26.pdf" },
+    { id: "bialystok-sciaga", title: "Białystok – ściąga", file: "materialy-do-nauki/Sciaga-Bialystok.png" },
     { id: "samorzad-gminny-plansza", title: "Samorząd gminny", file: "materialy-do-nauki/Samorząd_Gminny.png" },
     { id: "pracownicy-samorzadowi-plansza", title: "Pracownicy samorządowi", file: "materialy-do-nauki/Ustawa_o_pracownikach_samorządowych.png" },
     { id: "kodeks-postepowania", title: "Kodeks postępowania administracyjnego", file: "materialy-do-nauki/Kodeks postępowania.png" },
